@@ -126,3 +126,7 @@ COMPARISON.md              Main generated comparison artifact
 ## CV Pitch
 
 Built a side-by-side PyTorch and TensorFlow/Keras benchmark for the same tabular default-classification task, covering data loaders, MLP training, BatchNorm/Dropout, save-load inference checks, and a reproducible comparison report.
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
