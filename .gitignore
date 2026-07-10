@@ -1,0 +1,19 @@
+# dataset + model sinh ra (tao lai bang code)
+data/
+results/
+
+# local agent/editor state
+.ai/
+.env
+.env.*
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# giu COMPARISON.md lam artifact (KHONG ignore)
