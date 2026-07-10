@@ -3,6 +3,7 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.12-red)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.18-orange)
 ![Task](https://img.shields.io/badge/Task-tabular%20default%20classification-blue)
+[![CI](https://github.com/dafiiscoding/skill-deeplearning/actions/workflows/ci.yml/badge.svg)](https://github.com/dafiiscoding/skill-deeplearning/actions/workflows/ci.yml)
 
 One tabular binary-classification problem implemented twice: once with a manual
 PyTorch training loop and once with TensorFlow/Keras. The goal is not to chase a
